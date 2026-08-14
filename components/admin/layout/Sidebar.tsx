@@ -36,7 +36,7 @@ export function AdminSidebar({ mobile, closeSidebar }: Props) {
     <aside
       className={`
       w-[280px]
-      h-screen
+      ${mobile ? "h-full" : "h-screen"}
       border-r
       bg-card
       flex
