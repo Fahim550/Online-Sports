@@ -47,7 +47,10 @@ export function AdminSidebar({ mobile, closeSidebar }: Props) {
         <h2 className="font-bold text-xl">STORE ADMIN</h2>
       </div>
 
-      <div className="flex-1 overflow-y-auto scrollbar-none p-4">
+      <div
+        className="flex-1 overflow-y-auto scrollbar-none p-4"
+        style={{ WebkitOverflowScrolling: "touch", touchAction: "pan-y" }}
+      >
         {sections.map((section) => {
           const items = sidebarItems.filter((i) => i.section === section);
           if (items.length === 0) return null;
@@ -131,6 +134,7 @@ export function AdminSidebar({ mobile, closeSidebar }: Props) {
           "
           onClick={handleLogout}
         >
+          aside
           <LogOut className="h-5 w-5" />
           Logout
         </button>
